@@ -74,6 +74,9 @@ def validate(courses: list[dict], sessions: list[dict]) -> list[str]:
     for index, session in enumerate(sessions, start=1):
         if session.get("course_id") not in known_ids:
             errors.append(f"Sessão {index}: curso não existe na lista.")
+            continue
+        if session.get("date") is None and session.get("minutes") is None and not session.get("notes"):
+            continue
         if not valid_date(session.get("date")) or not session.get("date"):
             errors.append(f"Sessão {index}: data inválida ou ausente.")
         minutes = session.get("minutes")
@@ -90,7 +93,7 @@ def render_section(courses: list[dict], sessions: list[dict]) -> str:
     in_progress = [c for c in courses if c["status"] == "in_progress"]
     next_course = next((c for c in courses if c["status"] == "not_started"), None)
     current = in_progress[0] if in_progress else next_course
-    total_minutes = sum(session["minutes"] for session in sessions)
+    total_minutes = sum(session.get("minutes") or 0 for session in sessions)
     hours, minutes = divmod(total_minutes, 60)
     hours_label = f"{hours} h" + (f" {minutes} min" if minutes else "")
 

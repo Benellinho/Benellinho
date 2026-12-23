@@ -39,6 +39,11 @@ class LearningJourneyTests(unittest.TestCase):
         self.assertIn("1 h 35 min", section)
         self.assertIn("Próximo curso", section)
 
+    def test_blank_first_session_template_is_valid_and_adds_no_hours(self):
+        template = [{"course_id": "sample", "date": None, "minutes": None, "notes": ""}]
+        self.assertEqual(validate(self.courses, template), [])
+        self.assertIn("0 h", render_section(self.courses, template))
+
     def test_marked_update_preserves_surrounding_readme(self):
         readme = f"before\n{START}\nold\n{END}\nafter\n"
         updated = replace_marked_section(readme, "new section")

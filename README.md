@@ -5,13 +5,13 @@ Tenho interesse em programação, inteligência artificial e desenvolvimento de 
 ## Minha Jornada de Estudos
 
 <!-- LEARNING-JOURNEY:START -->
-**Progresso:** 0/13 cursos concluídos (0%).
-**Em andamento:** 0 · **Horas registradas em sessões:** 0 h.
-**Próximo curso:** [Introduction to Generative AI](https://www.skills.google/paths/118/course_templates/536).
+**Progresso:** 1/13 cursos concluídos (8%).
+**Em andamento:** 0 · **Horas registradas em sessões:** 0 h 50 min.
+**Próximo curso:** [FluêncIA em Inteligência Artificial](https://www.ev.org.br/cursos/fluencIA).
 
 | # | Curso | Instituição | Estado | Progresso |
 |---:|---|---|---|---:|
-| 1 | [Introduction to Generative AI](https://www.skills.google/paths/118/course_templates/536) | Google Cloud | Não iniciado | 0% |
+| 1 | [Introduction to Generative AI](https://www.skills.google/paths/118/course_templates/536) | Google Cloud | Concluído | 100% |
 | 2 | [FluêncIA em Inteligência Artificial](https://www.ev.org.br/cursos/fluencIA) | Fundação Bradesco | Não iniciado | 0% |
 | 3 | [AI Foundations](https://academy.openai.com/public/courses/ai-foundations-dnq5w) | OpenAI Academy | Não iniciado | 0% |
 | 4 | [AI Fluency](https://learn.microsoft.com/en-us/training/paths/ai-fluency/) | Microsoft Learn | Não iniciado | 0% |

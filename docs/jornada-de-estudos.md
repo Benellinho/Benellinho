@@ -5,7 +5,7 @@ Esta é a primeira jornada de estudos organizada do perfil. O período planejado
 ## Onde ficam os dados
 
 - `data/courses.json` é a fonte de verdade dos cursos, status, progresso, links e credenciais disponíveis.
-- `data/study-sessions.json` contém somente sessões de estudo registradas com tempo real.
+- `data/study-sessions.json` começa com um registro em branco para o primeiro curso. Preencha a data e os minutos somente depois de uma sessão real; acrescente outros registros para novas sessões.
 - `certificates/` guarda os PDFs que você escolher publicar; o README lista os arquivos automaticamente.
 - `README.md` recebe uma representação gerada entre os marcadores `LEARNING-JOURNEY`.
 
@@ -29,7 +29,7 @@ Datas usam `AAAA-MM-DD`. Duração estimada não é tempo estudado.
 
 ## Registrar uma sessão real
 
-Adicione um objeto a `data/study-sessions.json`:
+Preencha o primeiro objeto em `data/study-sessions.json` ou acrescente outro objeto para uma nova sessão:
 
 ```json
 {
@@ -40,7 +40,7 @@ Adicione um objeto a `data/study-sessions.json`:
 }
 ```
 
-Informe minutos efetivamente estudados. O total de horas do README é calculado apenas dessas sessões.
+Informe minutos efetivamente estudados e a data real da sessão. O registro inicial em branco não conta como estudo; o total de horas do README é calculado apenas a partir de sessões preenchidas.
 
 ## Registrar credenciais
 
