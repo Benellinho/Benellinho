@@ -1,6 +1,6 @@
 # Benellinho
 
-Tenho interesse em programação, inteligência artificial e desenvolvimento de assistentes virtuais. Estou desenvolvendo um projeto pessoal de assistente virtual e organizando esta trilha para acompanhar meus estudos.
+Tenho interesse em programação, inteligência artificial e desenvolvimento de assistentes virtuais. Estou desenvolvendo um projeto pessoal de assistente virtual. Esta é minha primeira jornada de estudos organizada, planejada para acontecer ao longo de três meses, de dezembro de 2026 a fevereiro de 2027 (12/2026–02/2027).
 
 ## Minha Jornada de Estudos
 
@@ -41,4 +41,4 @@ Meu assistente virtual está em desenvolvimento. Vou compartilhar aqui o reposit
 
 ## Manutenção
 
-Documentei como mantenho a [jornada de aprendizado](docs/learning-journey.md). Os dados dos cursos e das sessões ficam em `data/`; a seção acima é gerada localmente.
+Documentei como mantenho a [jornada de estudos](docs/jornada-de-estudos.md). Os dados dos cursos e das sessões ficam em `data/`; a seção acima é gerada localmente.

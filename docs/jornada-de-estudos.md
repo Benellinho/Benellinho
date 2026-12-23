@@ -1,5 +1,7 @@
 # Manter a jornada de aprendizado
 
+Esta é a primeira jornada de estudos organizada do perfil. O período planejado é de dezembro de 2026 a fevereiro de 2027 (12/2026–02/2027). As datas individuais dos cursos continuam sem preenchimento até que o estudo de cada curso comece.
+
 ## Onde ficam os dados
 
 - `data/courses.json` é a fonte de verdade dos cursos, status, progresso, links e credenciais disponíveis.
