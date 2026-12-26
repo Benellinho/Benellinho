@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="235" viewBox="0 0 900 235" role="img" aria-labelledby="title description">
+  <title id="title">Resumo do perfil GitHub de Lucas Benelli</title>
+  <desc id="description">383 contribuições e 10 repositórios públicos, conforme os dados do cartão enviado.</desc>
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111115"/>
+      <stop offset="1" stop-color="#111115"/>
+    </linearGradient>
+    <linearGradient id="realce" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B8141A"/>
+      <stop offset="1" stop-color="#6E0A0E"/>
+    </linearGradient>
+    <style>
+      .texto { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+      .rotulo { fill: #7D828A; font-size: 14px; font-weight: 650; letter-spacing: 1.1px; }
+      .numero { fill: #F2F4F7; font-size: 38px; font-weight: 750; }
+      .caixa { fill: #111115; stroke: #6E0A0E; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="896" height="231" rx="24" fill="url(#fundo)" stroke="#6E0A0E" stroke-width="2"/>
+  <rect x="26" y="25" width="848" height="3" rx="2" fill="url(#realce)"/>
+  <text class="texto" x="42" y="66" fill="#F2F4F7" font-size="25" font-weight="750">Resumo do perfil</text>
+  <text class="texto" x="43" y="89" fill="#7D828A" font-size="13" letter-spacing=".5">GitHub · Lucas Benelli</text>
+
+  <g class="texto">
+    <rect class="caixa" x="30" y="108" width="405" height="105" rx="17"/>
+    <text class="rotulo" x="52" y="139">CONTRIBUIÇÕES</text>
+    <text class="numero" x="52" y="185">383</text>
+    <rect x="52" y="199" width="170" height="4" rx="2" fill="url(#realce)"/>
+
+    <rect class="caixa" x="465" y="108" width="405" height="105" rx="17"/>
+    <text class="rotulo" x="487" y="139">REPOSITÓRIOS</text>
+    <text class="numero" x="487" y="185">10</text>
+    <rect x="487" y="199" width="170" height="4" rx="2" fill="url(#realce)"/>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="title description">
+  <title id="title">Áreas de interesse</title>
+  <desc id="description">Programação, inteligência artificial e desenvolvimento de assistentes virtuais.</desc>
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111115"/>
+      <stop offset="1" stop-color="#111115"/>
+    </linearGradient>
+    <linearGradient id="realce" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B8141A"/>
+      <stop offset="1" stop-color="#6E0A0E"/>
+    </linearGradient>
+    <style>
+      .texto { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+      .titulo { fill: #F2F4F7; font-size: 18px; font-weight: 700; }
+      .sub { fill: #7D828A; font-size: 13px; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="896" height="186" rx="24" fill="url(#fundo)" stroke="#6E0A0E" stroke-width="2"/>
+  <text class="texto" x="30" y="39" fill="#F2F4F7" font-size="20" font-weight="750">Áreas de interesse</text>
+  <g class="texto">
+    <rect x="24" y="58" width="274" height="105" rx="16" fill="#111115" stroke="#6E0A0E"/>
+    <rect x="24" y="58" width="4" height="105" rx="2" fill="url(#realce)"/>
+    <text class="titulo" x="44" y="101">Programação</text>
+    <text class="sub" x="44" y="128">Estudos e prática</text>
+
+    <rect x="313" y="58" width="274" height="105" rx="16" fill="#111115" stroke="#6E0A0E"/>
+    <rect x="313" y="58" width="4" height="105" rx="2" fill="url(#realce)"/>
+    <text class="titulo" x="333" y="101">Inteligência artificial</text>
+    <text class="sub" x="333" y="128">Trilha de aprendizado</text>
+
+    <rect x="602" y="58" width="274" height="105" rx="16" fill="#111115" stroke="#6E0A0E"/>
+    <rect x="602" y="58" width="4" height="105" rx="2" fill="url(#realce)"/>
+    <text class="titulo" x="622" y="101">Assistentes virtuais</text>
+    <text class="sub" x="622" y="128">Projeto pessoal em andamento</text>
+  </g>
+</svg>

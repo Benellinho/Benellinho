@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="696" viewBox="0 0 1100 696" role="img" aria-labelledby="title description">
+  <title id="title">Tabela visual da jornada de estudos</title>
+  <desc id="description">13 cursos organizados por curso, instituição, estado e progresso. Os links ficam na tabela em texto expansível do README.</desc>
+  <defs>
+    <linearGradient id="realce" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B8141A"/><stop offset="1" stop-color="#6E0A0E"/></linearGradient>
+    <style>
+      .heading { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; fill: #F2F4F7; font-size: 23px; font-weight: 750; }
+      .subheading { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; fill: #7D828A; font-size: 13px; }
+      .column { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; fill: #F2F4F7; font-size: 15px; font-weight: 700; letter-spacing: .4px; }
+      .cell { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; fill: #F2F4F7; font-size: 18px; }
+      .muted { fill: #7D828A; }
+      .progress { font-weight: 700; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="1096" height="692" rx="20" fill="#111115" stroke="#6E0A0E" stroke-width="2"/>
+  <rect x="22" y="22" width="1056" height="3" rx="2" fill="url(#realce)"/>
+  <text class="heading" x="38" y="62">Cursos da minha jornada</text>
+  <text class="subheading" x="39" y="84">Estado e progresso registrados por mim</text>
+  <rect x="20" y="101" width="1060" height="45" fill="#6E0A0E"/>
+  <text class="column" x="38" y="129">#</text>
+  <text class="column" x="86" y="129">CURSO</text>
+  <text class="column" x="525" y="129">INSTITUIÇÃO</text>
+  <text class="column" x="790" y="129">ESTADO</text>
+  <text class="column" x="1018" y="129" text-anchor="end">PROGRESSO</text>
+
+  <rect x="20" y="146" width="1060" height="42" fill="#111115"/>
+  <text class="cell muted" x="38" y="173">1</text><text class="cell" x="86" y="173">Introduction to Generative AI</text><text class="cell muted" x="525" y="173">Google Cloud</text><text class="cell" x="790" y="173">Concluído</text><text class="cell progress" x="1018" y="173" text-anchor="end">100%</text>
+  <path d="M 30 187.5 H 1070" stroke="#6E0A0E" stroke-opacity=".55"/>
+  <rect x="20" y="188" width="1060" height="42" fill="#171419"/>
+  <text class="cell muted" x="38" y="215">2</text><text class="cell" x="86" y="215">FluêncIA em Inteligência Artificial</text><text class="cell muted" x="525" y="215">Fundação Bradesco</text><text class="cell" x="790" y="215">Não iniciado</text><text class="cell progress" x="1018" y="215" text-anchor="end">0%</text>
+  <path d="M 30 229.5 H 1070" stroke="#6E0A0E" stroke-opacity=".55"/>
+  <rect x="20" y="230" width="1060" height="42" fill="#111115"/>
+  <text class="cell muted" x="38" y="257">3</text><text class="cell" x="86" y="257">AI Foundations</text><text class="cell muted" x="525" y="257">OpenAI Academy</text><text class="cell" x="790" y="257">Não iniciado</text><text class="cell progress" x="1018" y="257" text-anchor="end">0%</text>
+  <path d="M 30 271.5 H 1070" stroke="#6E0A0E" stroke-opacity=".55"/>
+  <rect x="20" y="272" width="1060" height="42" fill="#171419"/>
+  <text class="cell muted" x="38" y="299">4</text><text class="cell" x="86" y="299">AI Fluency</text><text class="cell muted" x="525" y="299">Microsoft Learn</text><text class="cell" x="790" y="299">Não iniciado</text><text class="cell progress" x="1018" y="299" text-anchor="end">0%</text>
+  <path d="M 30 313.5 H 1070" stroke="#6E0A0E" stroke-opacity=".55"/>
+  <rect x="20" y="314" width="1060" height="42" fill="#111115"/>
+  <text class="cell muted" x="38" y="341">5</text><text class="cell" x="86" y="341">Artificial Intelligence Fundamentals</text><text class="cell muted" x="525" y="341">IBM SkillsBuild</text><text class="cell" x="790" y="341">Não iniciado</text><text class="cell progress" x="1018" y="341" text-anchor="end">0%</text>
+  <path d="M 30 355.5 H 1070" stroke="#6E0A0E" stroke-opacity=".55"/>
+  <rect x="20" y="356" width="1060" height="42" fill="#171419"/>
+  <text class="cell muted" x="38" y="383">6</text><text class="cell" x="86" y="383">Claude 101</text><text class="cell muted" x="525" y="383">Anthropic / Claude Academy</text><text class="cell" x="790" y="383">Não iniciado</text><text class="cell progress" x="1018" y="383" text-anchor="end">0%</text>
+  <path d="M 30 397.5 H 1070" stroke="#6E0A0E" stroke-opacity=".55"/>
+  <rect x="20" y="398" width="1060" height="42" fill="#111115"/>
+  <text class="cell muted" x="38" y="425">7</text><text class="cell" x="86" y="425">Introduction to Modern AI</text><text class="cell muted" x="525" y="425">Cisco Networking Academy</text><text class="cell" x="790" y="425">Não iniciado</text><text class="cell progress" x="1018" y="425" text-anchor="end">0%</text>
+  <path d="M 30 439.5 H 1070" stroke="#6E0A0E" stroke-opacity=".55"/>
+  <rect x="20" y="440" width="1060" height="42" fill="#171419"/>
+  <text class="cell muted" x="38" y="467">8</text><text class="cell" x="86" y="467">Python Curriculum</text><text class="cell muted" x="525" y="467">freeCodeCamp</text><text class="cell" x="790" y="467">Não iniciado</text><text class="cell progress" x="1018" y="467" text-anchor="end">0%</text>
+  <path d="M 30 481.5 H 1070" stroke="#6E0A0E" stroke-opacity=".55"/>
+  <rect x="20" y="482" width="1060" height="42" fill="#111115"/>
+  <text class="cell muted" x="38" y="509">9</text><text class="cell" x="86" y="509">Claude Code 101</text><text class="cell muted" x="525" y="509">Anthropic / Claude Academy</text><text class="cell" x="790" y="509">Não iniciado</text><text class="cell progress" x="1018" y="509" text-anchor="end">0%</text>
+  <path d="M 30 523.5 H 1070" stroke="#6E0A0E" stroke-opacity=".55"/>
+  <rect x="20" y="524" width="1060" height="42" fill="#171419"/>
+  <text class="cell muted" x="38" y="551">10</text><text class="cell" x="86" y="551">Claude Code in Action</text><text class="cell muted" x="525" y="551">Anthropic / Claude Academy</text><text class="cell" x="790" y="551">Não iniciado</text><text class="cell progress" x="1018" y="551" text-anchor="end">0%</text>
+  <path d="M 30 565.5 H 1070" stroke="#6E0A0E" stroke-opacity=".55"/>
+  <rect x="20" y="566" width="1060" height="42" fill="#111115"/>
+  <text class="cell muted" x="38" y="593">11</text><text class="cell" x="86" y="593">Technology Job Simulation</text><text class="cell muted" x="525" y="593">Deloitte / Forage</text><text class="cell" x="790" y="593">Não iniciado</text><text class="cell progress" x="1018" y="593" text-anchor="end">0%</text>
+  <path d="M 30 607.5 H 1070" stroke="#6E0A0E" stroke-opacity=".55"/>
+  <rect x="20" y="608" width="1060" height="42" fill="#171419"/>
+  <text class="cell muted" x="38" y="635">12</text><text class="cell" x="86" y="635">Become an Agentblazer Champion 2026</text><text class="cell muted" x="525" y="635">Salesforce Trailhead</text><text class="cell" x="790" y="635">Não iniciado</text><text class="cell progress" x="1018" y="635" text-anchor="end">0%</text>
+  <path d="M 30 649.5 H 1070" stroke="#6E0A0E" stroke-opacity=".55"/>
+  <rect x="20" y="650" width="1060" height="42" fill="#111115"/>
+  <text class="cell muted" x="38" y="677">13</text><text class="cell" x="86" y="677">Introduction to Model Context Protocol</text><text class="cell muted" x="525" y="677">Anthropic / Claude Academy</text><text class="cell" x="790" y="677">Não iniciado</text><text class="cell progress" x="1018" y="677" text-anchor="end">0%</text>
+</svg>

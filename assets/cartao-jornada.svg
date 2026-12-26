@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="title description">
+  <title id="title">Resumo da jornada de estudos</title>
+  <desc id="description">1 de 13 cursos concluídos, 8 por cento de progresso, 50 minutos registrados e próximo curso FluêncIA em Inteligência Artificial.</desc>
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111115"/>
+      <stop offset="1" stop-color="#111115"/>
+    </linearGradient>
+    <linearGradient id="realce" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B8141A"/>
+      <stop offset="1" stop-color="#6E0A0E"/>
+    </linearGradient>
+    <style>
+      .texto { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+      .rotulo { fill: #7D828A; font-size: 13px; font-weight: 650; letter-spacing: 1px; }
+      .numero { fill: #F2F4F7; font-size: 31px; font-weight: 750; }
+      .caixa { fill: #111115; stroke: #6E0A0E; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="896" height="266" rx="24" fill="url(#fundo)" stroke="#6E0A0E" stroke-width="2"/>
+  <rect x="26" y="25" width="848" height="3" rx="2" fill="url(#realce)"/>
+  <text class="texto" x="42" y="62" fill="#F2F4F7" font-size="23" font-weight="750">Minha jornada de estudos</text>
+  <text class="texto" x="43" y="84" fill="#7D828A" font-size="13">Primeira jornada · 12/2026–02/2027</text>
+
+  <g class="texto">
+    <rect class="caixa" x="30" y="103" width="264" height="95" rx="16"/>
+    <text class="rotulo" x="49" y="130">CURSOS CONCLUÍDOS</text>
+    <text class="numero" x="49" y="166">1 / 13</text>
+    <rect x="49" y="181" width="226" height="5" rx="3" fill="#6E0A0E"/>
+    <rect x="49" y="181" width="18" height="5" rx="3" fill="url(#realce)"/>
+
+    <rect class="caixa" x="318" y="103" width="264" height="95" rx="16"/>
+    <text class="rotulo" x="337" y="130">PROGRESSO</text>
+    <text class="numero" x="337" y="166">8%</text>
+    <rect x="337" y="181" width="226" height="5" rx="3" fill="#6E0A0E"/>
+    <rect x="337" y="181" width="18" height="5" rx="3" fill="url(#realce)"/>
+
+    <rect class="caixa" x="606" y="103" width="264" height="95" rx="16"/>
+    <text class="rotulo" x="625" y="130">TEMPO REGISTRADO</text>
+    <text class="numero" x="625" y="166">50 min</text>
+    <rect x="625" y="181" width="226" height="5" rx="3" fill="url(#realce)"/>
+  </g>
+  <text class="texto" x="42" y="229" fill="#7D828A" font-size="13" font-weight="650">PRÓXIMO CURSO</text>
+  <text class="texto" x="42" y="251" fill="#F2F4F7" font-size="17" font-weight="650">FluêncIA em Inteligência Artificial</text>
+</svg>
